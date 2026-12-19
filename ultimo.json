@@ -1,0 +1,20 @@
+{
+ "tag_name": "2026-12-19-e1ed9f4",
+ "name": "GB-CAD 2026-12-19-e1ed9f4",
+ "body": "## Novità\n* Aggiornamenti automatici: all'avvio GB-CAD controlla se c'è una versione nuova e propone di installarla (avviso in basso a destra)\n* Comando AGGIORNAMENTI e menu ? > Verifica aggiornamenti\n* Comprende tutte le novità del 19/12/2026: coordinate 3D, xref come AutoCAD, file VBA binari e .dvb, funzioni della versione web v100\n",
+ "html_url": "https://github.com/gbucciante/gbcad-aggiornamenti/tree/rilascio-2026-12-19-e1ed9f4",
+ "assets": [
+  {
+   "name": "GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.msi",
+   "size": 21541376,
+   "digest": "sha256:36dc01b5675ffe537c38157f0fe523e699f907e999fb0caf224fe10984ad2cb2",
+   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-19-e1ed9f4/GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.msi"
+  },
+  {
+   "name": "GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.zip",
+   "size": 20036953,
+   "digest": "sha256:221590e7cd68c60f4fc6ae2e3f141bfe585cff77cb47ef9c578abdb172eed241",
+   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-19-e1ed9f4/GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.zip"
+  }
+ ]
+}
