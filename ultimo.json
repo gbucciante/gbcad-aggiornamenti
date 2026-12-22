@@ -1,20 +1,26 @@
 {
- "tag_name": "2026-12-19-e1ed9f4",
- "name": "GB-CAD 2026-12-19-e1ed9f4",
- "body": "## Novità\n* Aggiornamenti automatici: all'avvio GB-CAD controlla se c'è una versione nuova e propone di installarla (avviso in basso a destra)\n* Comando AGGIORNAMENTI e menu ? > Verifica aggiornamenti\n* Comprende tutte le novità del 19/12/2026: coordinate 3D, xref come AutoCAD, file VBA binari e .dvb, funzioni della versione web v100\n",
- "html_url": "https://github.com/gbucciante/gbcad-aggiornamenti/tree/rilascio-2026-12-19-e1ed9f4",
+ "tag_name": "2026-12-21-5b0bac8",
+ "name": "GB-CAD 2026-12-21-5b0bac8",
+ "body": "## Novità\n\n- GB-CAD ora c'è anche per **Linux x64** (Ubuntu 20.04, Debian 11, Fedora 32 e successive): estrarre il .tar.gz e lanciare `./installa.sh`.\n- Gli aggiornamenti automatici funzionano anche su Linux e macOS: GB-CAD scarica il pacchetto, ne controlla l'impronta SHA-256, si chiude, si aggiorna e si riapre.\n- Su Windows nessun cambiamento nel programma.\n",
+ "html_url": "https://github.com/gbucciante/gbcad-aggiornamenti/tree/rilascio-2026-12-21-5b0bac8",
  "assets": [
   {
-   "name": "GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.msi",
-   "size": 21541376,
-   "digest": "sha256:36dc01b5675ffe537c38157f0fe523e699f907e999fb0caf224fe10984ad2cb2",
-   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-19-e1ed9f4/GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.msi"
+   "name": "GB-CAD-Rust-2026-12-21-5b0bac8-Windows-x64.msi",
+   "size": 21545472,
+   "digest": "sha256:6d27a3266c9eec1bc4eb2e38ae6b328298089e40983dfa6e9d81275358832455",
+   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-21-5b0bac8/GB-CAD-Rust-2026-12-21-5b0bac8-Windows-x64.msi"
   },
   {
-   "name": "GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.zip",
-   "size": 20036953,
-   "digest": "sha256:221590e7cd68c60f4fc6ae2e3f141bfe585cff77cb47ef9c578abdb172eed241",
-   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-19-e1ed9f4/GB-CAD-Rust-2026-12-19-e1ed9f4-Windows-x64.zip"
+   "name": "GB-CAD-Rust-2026-12-21-5b0bac8-Windows-x64.zip",
+   "size": 20041482,
+   "digest": "sha256:63cef791f179f2a791c79b492e7918b5d86c0eeead0e4b9b4beec27021d0835f",
+   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-21-5b0bac8/GB-CAD-Rust-2026-12-21-5b0bac8-Windows-x64.zip"
+  },
+  {
+   "name": "GB-CAD-Rust-2026-12-21-5b0bac8-Linux-x64.tar.gz",
+   "size": 19371284,
+   "digest": "sha256:7b2febba6858cdb8bb6381cc7b4102c43823f666ba8cf44adde01dc3f3e17e6c",
+   "browser_download_url": "https://raw.githubusercontent.com/gbucciante/gbcad-aggiornamenti/rilascio-2026-12-21-5b0bac8/GB-CAD-Rust-2026-12-21-5b0bac8-Linux-x64.tar.gz"
   }
  ]
 }
